@@ -1,0 +1,24 @@
+---
+import profile from '../../data/profile.json';
+const items = profile.exploring;
+---
+<section class="overflow-hidden border-y border-line bg-surface py-6 text-fg" aria-label="Currently exploring">
+  <p class="sr-only">Currently exploring: {items.join(', ')}</p>
+  <div class="marquee flex w-max gap-8 font-display text-3xl font-bold uppercase tracking-tighter sm:text-5xl" aria-hidden="true">
+    {[0, 1].map(() => (
+      <div class="flex shrink-0 gap-8">
+        <span class="font-mono text-sm font-normal normal-case tracking-normal text-accent-soft self-center">currently_exploring →</span>
+        {items.map((t) => (
+          <span class="flex items-center gap-8">{t}<span class="text-accent">✦</span></span>
+        ))}
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .marquee { animation: marquee 30s linear infinite; }
+  }
+  @keyframes marquee { to { transform: translateX(calc(-50% - 1rem)); } }
+</style>

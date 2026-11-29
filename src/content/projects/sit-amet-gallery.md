@@ -1,10 +1,11 @@
 ---
-title: "Sit Amet DevTools"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+title: "Sit Amet Gallery"
+description: "Galeri dan toko online untuk karya visual."
 publishedAt: 2026-04-01
-category: "Infrastructure & Developer Tools"
-tags: [Docker, CI/CD, GCP]
-featured: false
+category: "Website"
+tags: [Next.js, Stripe]
+featured: true
+cover: "../../assets/projects/sit-amet-gallery.svg"
 draft: true
 ---
 

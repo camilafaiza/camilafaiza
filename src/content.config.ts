@@ -13,11 +13,11 @@ const base = {
 
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/projects' }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     ...base,
-    category: z.string(),
+    category: z.enum(["Website", "Logo & Brand Design", "Video", "Photography"]),
     featured: z.boolean().default(false),
-    cover: z.string().optional(),
+    cover: image().optional(), // path relatif ke src/assets, dioptimasi otomatis
   }),
 });
 

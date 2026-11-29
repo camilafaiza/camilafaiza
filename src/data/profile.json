@@ -1,13 +1,156 @@
 {
   "name": "Camila Faiza",
-  "role": "Backend Engineer",
+  "role": "Software Engineer",
   "location": "Jakarta, ID",
-  "headline": "Lorem ipsum dolor sit amet.",
-  "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "headline": "I build software, and the stories around it.",
+  "bio": "Software engineer with 4+ years of experience building production systems. Outside of code, I design logos, edit videos, and take photographs.",
   "photo": "/images/profile.jpg",
-  "email": "hello@example.com",
+  "email": "camilafaizam@gmail.com",
+  "resume": "/camila-faiza-resume.pdf",
   "socials": [
-    { "label": "GitHub", "url": "https://github.com/" },
-    { "label": "LinkedIn", "url": "https://linkedin.com/in/" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/camilafaiza"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/camilafaiza"
+    }
+  ],
+  "about": {
+    "heading": "Engineer by trade, maker by nature.",
+    "paragraphs": [
+      "I've spent the last four years building backend systems for banks and fintech: microservices, event-driven flows with Kafka, secure APIs, and the CI/CD pipelines that ship them.",
+      "Before that, I designed and built a tracer study web app at Universitas Andalas, from stakeholder interviews and Figma prototypes all the way to deployment. That end-to-end habit stuck with me, whether the output is a service, a logo, or a video."
+    ],
+    "stats": [
+      {
+        "value": "4+",
+        "label": "years in production engineering"
+      },
+      {
+        "value": "30+",
+        "label": "APIs delivered for a bill payment platform"
+      },
+      {
+        "value": "7000+",
+        "label": "yearly users on a web app I built"
+      },
+      {
+        "value": "80%",
+        "label": "faster new-service setup via a shared library"
+      }
+    ],
+    "education": "B.Sc. Information Systems, Universitas Andalas (2019–2024)"
+  },
+  "focus": [
+    {
+      "title": "Website",
+      "desc": "End-to-end web apps and the systems behind them, from user research and prototypes to APIs and deployment.",
+      "tools": [
+        "Java",
+        "Go",
+        "Spring Boot",
+        "React",
+        "Laravel",
+        "Figma"
+      ]
+    },
+    {
+      "title": "Logo & Brand Design",
+      "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "tools": [
+        "Figma",
+        "Lorem"
+      ]
+    },
+    {
+      "title": "Video",
+      "desc": "Ut enim ad minim veniam, quis nostrud exercitation.",
+      "tools": [
+        "Lorem",
+        "Ipsum"
+      ]
+    },
+    {
+      "title": "Photography",
+      "desc": "Duis aute irure dolor in reprehenderit in voluptate.",
+      "tools": [
+        "Lorem",
+        "Ipsum"
+      ]
+    }
+  ],
+  "exploring": [
+    "Lorem ipsum",
+    "Dolor sit",
+    "Amet consectetur",
+    "Adipiscing elit",
+    "Sed do eiusmod"
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "Java",
+        "Go",
+        "TypeScript",
+        "PHP",
+        "Lua"
+      ]
+    },
+    {
+      "group": "Frameworks",
+      "items": [
+        "Spring Boot",
+        "Go Fiber",
+        "React",
+        "Laravel",
+        "Astro"
+      ]
+    },
+    {
+      "group": "Data & Messaging",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Kafka",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "group": "DevOps",
+      "items": [
+        "Docker",
+        "Jenkins",
+        "OpenShift",
+        "GCP",
+        "Git"
+      ]
+    },
+    {
+      "group": "Design",
+      "items": [
+        "Figma",
+        "Lorem",
+        "Ipsum"
+      ]
+    },
+    {
+      "group": "Video",
+      "items": [
+        "Lorem",
+        "Ipsum"
+      ]
+    },
+    {
+      "group": "Photography",
+      "items": [
+        "Lorem",
+        "Ipsum"
+      ]
+    }
   ]
 }

@@ -1,0 +1,9 @@
+---
+import profile from '../../data/profile.json';
+---
+<footer class="border-t border-line">
+  <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 font-mono text-xs uppercase tracking-[0.15em] text-muted sm:flex-row sm:justify-between sm:px-8">
+    <p>{profile.name} © {new Date().getFullYear()}</p>
+    <p>Built with Astro · Static-first</p>
+  </div>
+</footer>

@@ -1,0 +1,50 @@
+---
+import SectionLabel from '../layout/SectionLabel.astro';
+import profile from '../../data/profile.json';
+
+// Form dikirim lewat Web3Forms (tanpa backend). Key di .env: PUBLIC_WEB3FORMS_KEY
+const formKey = import.meta.env.PUBLIC_WEB3FORMS_KEY;
+const field = 'w-full border border-line bg-surface px-4 py-3 text-fg placeholder:text-muted/60 focus:border-accent focus:outline-none';
+const label = 'mb-2 block font-mono text-xs uppercase tracking-[0.15em] text-muted';
+---
+<section id="contact" class="mx-auto max-w-7xl scroll-mt-20 px-4 py-16 sm:px-8 lg:py-28">
+  <SectionLabel index="04" title="Get in Touch" />
+  <div class="mt-10 grid gap-12 lg:grid-cols-12">
+    <div class="lg:col-span-6">
+      <h2 class="font-display text-[clamp(2.75rem,7vw,6.5rem)] font-bold uppercase leading-[0.9] tracking-tighter">
+        Let's build<br />something<span class="text-accent">.</span>
+      </h2>
+      <p class="mt-8 max-w-md text-lg text-fg/80">Punya project, kolaborasi, atau sekadar mau ngobrol? Kirim pesan, aku balas secepatnya.</p>
+      <a href={`mailto:${profile.email}`} class="link-underline mt-8 inline-block font-display text-xl font-medium break-all sm:text-2xl">{profile.email}</a>
+      <ul class="mt-6 flex gap-6 font-mono text-xs uppercase tracking-[0.15em]">
+        {profile.socials.map((s) => (
+          <li><a href={s.url} rel="me noopener" target="_blank" class="link-underline">{s.label} ↗</a></li>
+        ))}
+      </ul>
+    </div>
+
+    <form action="https://api.web3forms.com/submit" method="POST" class="flex flex-col gap-5 lg:col-span-5 lg:col-start-8">
+      <input type="hidden" name="access_key" value={formKey} />
+      <input type="hidden" name="subject" value={`Pesan baru dari ${profile.name} portfolio`} />
+      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
+      <div>
+        <label for="cf-name" class={label}>Nama</label>
+        <input id="cf-name" name="name" type="text" required autocomplete="name" placeholder="Nama kamu" class={field} />
+      </div>
+      <div>
+        <label for="cf-email" class={label}>Email</label>
+        <input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="kamu@email.com" class={field} />
+      </div>
+      <div>
+        <label for="cf-message" class={label}>Pesan</label>
+        <textarea id="cf-message" name="message" required rows="5" maxlength="5000" placeholder="Ceritakan project kamu..." class={field}></textarea>
+      </div>
+      <button type="submit" disabled={!formKey} class="group inline-flex items-center justify-between bg-accent px-6 py-4 font-display font-bold text-canvas transition-colors hover:bg-accent-soft disabled:cursor-not-allowed disabled:opacity-50">
+        Kirim pesan <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+      </button>
+      {!formKey && import.meta.env.DEV && (
+        <p class="font-mono text-xs text-accent-soft">// dev: isi PUBLIC_WEB3FORMS_KEY di .env supaya form aktif</p>
+      )}
+    </form>
+  </div>
+</section>

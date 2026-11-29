@@ -8,3 +8,9 @@ raw/*
 
 # config tool lokal
 .serena/
+
+# screenshot tool lokal
+.playwright-mcp/
+
+# env lokal
+.env

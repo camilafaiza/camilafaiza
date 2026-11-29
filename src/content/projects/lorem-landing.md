@@ -1,10 +1,11 @@
 ---
-title: "Lorem API Gateway"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+title: "Lorem Landing"
+description: "Landing page untuk lorem ipsum dolor sit amet."
 publishedAt: 2026-01-01
-category: "Backend Engineering"
-tags: [Golang, REST API, gRPC]
+category: "Website"
+tags: [Astro, Tailwind CSS]
 featured: true
+cover: "../../assets/projects/lorem-landing.svg"
 draft: true
 ---
 

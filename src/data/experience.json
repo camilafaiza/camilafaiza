@@ -1,4 +1,22 @@
 [
-  { "title": "Lorem Ipsum Engineer", "place": "Dolor Company", "period": "2024 – Sekarang", "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-  { "title": "Lorem Ipsum Intern", "place": "Sit Amet Inc.", "period": "2023 – 2024", "desc": "Sed do eiusmod tempor incididunt ut labore et dolore." }
+  {
+    "title": "Backend Engineer",
+    "place": "Boost Bank",
+    "period": "2025 – Now"
+  },
+  {
+    "title": "Backend Engineer",
+    "place": "Bank Jakarta",
+    "period": "2024 – 2025"
+  },
+  {
+    "title": "Software Engineer",
+    "place": "CDC Universitas Andalas",
+    "period": "2023 – 2024"
+  },
+  {
+    "title": "Backend Engineer",
+    "place": "Multipolar Technology",
+    "period": "2022 – 2023"
+  }
 ]

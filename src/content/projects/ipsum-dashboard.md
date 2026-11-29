@@ -1,10 +1,11 @@
 ---
-title: "Ipsum Event Pipeline"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+title: "Ipsum Dashboard"
+description: "Dashboard analitik lorem ipsum untuk tim internal."
 publishedAt: 2026-02-01
-category: "Distributed Systems"
-tags: [Kafka, Redis, Golang]
+category: "Website"
+tags: [React, Go, PostgreSQL]
 featured: true
+cover: "../../assets/projects/ipsum-dashboard.svg"
 draft: true
 ---
 

@@ -1,10 +1,11 @@
 ---
-title: "Dolor Cache Layer"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+title: "Dolor Journal"
+description: "Majalah online dengan CMS berbasis Markdown."
 publishedAt: 2026-03-01
-category: "Database & Caching"
-tags: [Redis, PostgreSQL]
+category: "Website"
+tags: [Astro, MDX]
 featured: true
+cover: "../../assets/projects/dolor-journal.svg"
 draft: true
 ---
 

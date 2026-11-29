@@ -1,7 +1,16 @@
 # raw/
 
-Data mentah untuk bahan konten website: CV (PDF), catatan project, screenshot, dll.
+Data mentah untuk bahan konten website. Isi folder ini **tidak di-commit** (lihat `.gitignore`)
+dan tidak ikut ke website. Untuk tombol "Download CV", salin versi aman ke `public/cv.pdf`.
 
-- Isi folder ini **tidak ikut di-commit** (lihat `.gitignore`), karena CV biasanya berisi data pribadi.
-- Folder ini juga tidak ikut ke website. Kalau nanti mau ada tombol "Download CV", salin versi
-  yang aman dipublikasikan ke `public/cv.pdf`.
+```
+raw/
+├── cv.pdf
+├── profil.txt        # headline, bio, kontak, sosmed
+├── skills.txt        # skill, tools per bidang, yang sedang dipelajari
+├── website/<nama>/   # screenshot + catatan (tujuan, peran, tools, link live)
+├── logo/<nama>/      # file logo + cerita konsep
+├── video/<nama>/     # link YouTube/Vimeo + thumbnail + deskripsi
+├── photography/<nama>/  # foto pilihan
+└── blog/             # draft artikel (.md / .txt)
+```

@@ -1,14 +1,18 @@
 ---
-import Base from '../layouts/BaseLayout.astro';
-import Hero from '../components/Hero.astro';
-import Projects from '../components/Projects.astro';
-import Experience from '../components/Experience.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/home/Hero.astro';
+import Skills from '../components/home/Skills.astro';
+import Portfolio from '../components/home/Portfolio.astro';
+import Exploring from '../components/home/Exploring.astro';
+import LatestWriting from '../components/home/LatestWriting.astro';
+import Contact from '../components/home/Contact.astro';
 import profile from '../data/profile.json';
 ---
-<Base title={`${profile.name} — ${profile.role}`} description={profile.bio}>
-  <main>
-    <Hero />
-    <Projects />
-    <Experience />
-  </main>
-</Base>
+<BaseLayout title={`${profile.name} — ${profile.role}`} description={profile.bio}>
+  <Hero />
+  <Skills />
+  <Portfolio />
+  <Exploring />
+  <LatestWriting />
+  <Contact />
+</BaseLayout>
