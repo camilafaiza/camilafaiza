@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+
+# data mentah pribadi (CV, dll) — hanya README yang di-commit
+raw/*
+!raw/README.md
+
+# config tool lokal
+.serena/

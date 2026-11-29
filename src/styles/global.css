@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Design tokens — dipakai sebagai utility Tailwind: bg-paper, text-ink, text-coral, font-display, dll. */
+@theme inline {
+  --color-ink: #171717;
+  --color-paper: #f5f1e8;
+  --color-coral: #ff6845;
+  --color-sage: #a8b5a0;
+  --color-line: #d9d3c5;
+
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  html { @apply bg-paper text-ink font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  code, pre, kbd { @apply font-mono; }
+  ::selection { @apply bg-coral text-ink; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-coral; }
+}

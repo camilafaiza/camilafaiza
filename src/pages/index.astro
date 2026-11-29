@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Projects from '../components/Projects.astro';
+import Experience from '../components/Experience.astro';
+import profile from '../data/profile.json';
+---
+<Base title={`${profile.name} — ${profile.role}`} description={profile.bio}>
+  <main>
+    <Hero />
+    <Projects />
+    <Experience />
+  </main>
+</Base>

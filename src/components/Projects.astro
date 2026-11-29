@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+
+// draft hanya tampil saat `npm run dev`
+const projects = (await getCollection('projects', ({ data }) => import.meta.env.DEV || !data.draft))
+  .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+---
+<section id="projects">
+  <h2>Projects</h2>
+  {projects.map((p) => (
+    <article>
+      {p.data.cover && <img src={p.data.cover} alt={p.data.title} loading="lazy" />}
+      <h3>{p.data.title}</h3>
+      <p>{p.data.description}</p>
+      <p>{p.data.tags.join(' · ')}</p>
+    </article>
+  ))}
+</section>
